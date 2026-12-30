@@ -1,0 +1,17 @@
+{
+  "name": "winter-eisfeld",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Rank English research abstracts against a German climate question. Inspect which translated concepts move each source up the list.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/eisfeld/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/eisfeld/model.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py eisfeld"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
